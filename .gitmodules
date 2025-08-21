@@ -10,3 +10,6 @@
 [submodule "popsci-model"]
 	path = popsci-model
 	url = https://github.com/CBIIT/popsci-model
+[submodule "crdc-popsci-cgc-data-transfer"]
+	path = crdc-popsci-cgc-data-transfer
+	url = https://github.com/CBIIT/crdc-popsci-cgc-data-transfer.git
