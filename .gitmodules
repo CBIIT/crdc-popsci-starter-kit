@@ -13,3 +13,6 @@
 [submodule "crdc-popsci-cgc-data-transfer"]
 	path = crdc-popsci-cgc-data-transfer
 	url = https://github.com/CBIIT/crdc-popsci-cgc-data-transfer.git
+[submodule "crdc-popsci-dataloader-v2"]
+	path = crdc-popsci-dataloader-v2
+	url = https://github.com/CBIIT/crdc-popsci-dataloader-v2
