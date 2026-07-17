@@ -4,12 +4,12 @@
 [submodule "crdc-popsci-backend"]
 	path = crdc-popsci-backend
 	url = https://github.com/CBIIT/crdc-popsci-backend
-[submodule "ccdi-popsci-dataloader"]
-	path = ccdi-popsci-dataloader
-	url = https://github.com/CBIIT/ccdi-popsci-dataloader
 [submodule "popsci-model"]
 	path = popsci-model
 	url = https://github.com/CBIIT/popsci-model
 [submodule "crdc-popsci-cgc-data-transfer"]
 	path = crdc-popsci-cgc-data-transfer
 	url = https://github.com/CBIIT/crdc-popsci-cgc-data-transfer.git
+[submodule "crdc-popsci-dataloader-v2"]
+	path = crdc-popsci-dataloader-v2
+	url = https://github.com/CBIIT/crdc-popsci-dataloader-v2.git
